@@ -1,8 +1,3 @@
-
-
-
-
-
 import os
 import motor.motor_asyncio
 from fastapi import FastAPI
